@@ -27,13 +27,10 @@
   height: 150px;
   margin-bottom: 18px;
   border-radius: 8px;
-  background: linear-gradient(160deg, #e3f2fd, #ffffff 58%, #fff3cd);
 }
 
 .image {
   width: min(140px, 80%);
-  aspect-ratio: 1;
-  object-fit: contain;
 }
 
 .status {
