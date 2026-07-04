@@ -1,14 +1,18 @@
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 20px;
   max-width: 1120px;
   margin: 0 auto;
 }
 
 .card {
-  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   overflow: hidden;
+  width: 190px;
   min-height: 250px;
   padding: 18px;
   border: 3px solid #263238;
@@ -16,10 +20,10 @@
 }
 
 .imageWrap {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
   height: 150px;
   margin-bottom: 18px;
   border-radius: 8px;
@@ -33,8 +37,9 @@
 }
 
 .status {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   min-height: 100vh;
   color: #ffffff;
   text-shadow: 3px 3px 0 #263238;
