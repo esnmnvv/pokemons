@@ -1,0 +1,41 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 20px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+  min-height: 250px;
+  padding: 18px;
+  border: 3px solid #263238;
+  border-radius: 8px;
+}
+
+.imageWrap {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  height: 150px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  background: linear-gradient(160deg, #e3f2fd, #ffffff 58%, #fff3cd);
+}
+
+.image {
+  width: min(140px, 80%);
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+.status {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  color: #ffffff;
+  text-shadow: 3px 3px 0 #263238;
+}
